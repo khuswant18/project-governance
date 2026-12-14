@@ -9,7 +9,7 @@ Well-known companies that have publicly acknowledged using and/or contributing t
 | AWS | Training material | Not applicable | Uses Kubescape in its security training material, not as a production adopter [link](https://catalog.workshops.aws/containersecurity/en-US/module2) |
 | Energi Danmark | End user | Production | Publicly talking about how they use Kubescape in their CI/CD pipeline [link](https://www.armosec.io/energi-danmark-business-support/) |
 | Intel | Not stated | Not stated | Using Kubescape for security prioritization [video](https://youtu.be/1iCW1KboypY?si=OjmnshWbpFNVPGJT) |
-| Ona (formerly Gitpod) | End user | Production | Used Kubescape in their SOC2 compliance process [link](https://www.armosec.io/gitpod/) |
+| Ona (formerly Gitpod) | End user | Not stated | Used Kubescape in their SOC2 compliance process [link](https://www.armosec.io/gitpod/) |
 | Orange Business | End user | Production | Talking about Kubescape/ARMO service they are doing [video](https://www.youtube.com/watch?v=cbJYCUM8578) |
 | Rabobank | End user | Not stated | Talked at KCD Amsterdam about having Kubescape in their technology stack [video](https://youtu.be/oa_YJmjwepI?si=vSrFW6seMKHj2Lze) [image](https://github.com/kubescape/kubescape/blob/master/docs/img/kcd-amsterdam-rabo.jpg) |
 | VMWare/Bitnami | Integration | Not applicable | Listing Kubescape in their public image/helm repository [link](https://github.com/bitnami/containers/tree/main/bitnami/kubescape) |
